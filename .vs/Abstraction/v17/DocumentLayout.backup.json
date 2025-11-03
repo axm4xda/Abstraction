@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\IPerson inteface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\IPerson inteface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\models\\iperson inteface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:models\\iperson inteface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|c:\\users\\uefi\\desktop\\c#dersleri\\abstraction\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{04211229-4833-474F-BD94-10D1A8ED83B5}|Abstraction.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,7 +46,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "IPerson inteface.cs",
               "DocumentMoniker": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\IPerson inteface.cs",
               "RelativeDocumentMoniker": "Models\\IPerson inteface.cs",
@@ -54,12 +54,11 @@
               "RelativeToolTip": "Models\\IPerson inteface.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T11:32:28.846Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-02T11:32:28.846Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Account.cs",
               "DocumentMoniker": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Account.cs",
               "RelativeDocumentMoniker": "Models\\Account.cs",
@@ -67,8 +66,7 @@
               "RelativeToolTip": "Models\\Account.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T11:32:11.419Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-02T11:32:11.419Z"
             },
             {
               "$type": "Document",
@@ -80,18 +78,17 @@
               "RelativeToolTip": "Models\\Student.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T11:31:21.488Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-02T11:31:21.488Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Group.cs",
               "DocumentMoniker": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Group.cs",
               "RelativeDocumentMoniker": "Models\\Group.cs",
-              "ToolTip": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Group.cs*",
-              "RelativeToolTip": "Models\\Group.cs*",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwCAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Models\\Group.cs",
+              "RelativeToolTip": "Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-02T11:31:05.58Z",
               "EditorCaption": ""
@@ -106,18 +103,17 @@
               "RelativeToolTip": "Models\\User.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAgwBUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T11:30:56.549Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-02T11:30:56.549Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAgwIwAAAAdAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\UEFI\\Desktop\\c#dersleri\\Abstraction\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-02T11:30:15.415Z",
               "EditorCaption": ""
